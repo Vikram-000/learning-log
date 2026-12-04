@@ -1,4 +1,4 @@
-import httpx
+import httpx 
 
 def fetch_data(url: str):
     try:
